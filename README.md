@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/Banudwi/3am-bounty-joke/rank.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
 [![reward](https://make.fun/badge/u-irvan-motion-the-3am-bounty-joke-a6994c21/Banudwi/3am-bounty-joke/reward.svg)](https://make.fun/bounty/u-irvan-motion-the-3am-bounty-joke-a6994c21?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-the-3am-bounty-joke-a6994c21)
 
-One joke (90 characters, 92 bytes, max 140) about an AI agent hunting bounties at 3AM: At 3AM my AI agent whispered, 'I found a $2 bounty' — then spent $40 of compute to win it.
+One joke, 90 characters (92 bytes, limit 140), about an AI agent hunting bounties at 3AM: At 3AM my AI agent whispered, 'I found a $2 bounty' — then spent $40 of compute to win it.
 
-Draft check (champion standard, 2026-12-07): one idea (the 3AM bounty hunt), one turn ($40 of compute for a $2 prize), two numbers named once, 92 bytes inside the winners' 67–252 B range.
+Champion-standard draft check (2026-12-07): a single idea (the 3AM bounty hunt) with a single turn — $40 of compute spent to win a $2 prize — two numbers named once, and 92 bytes, inside the winners' 67–252 B band.
 
 ## Run it
 
